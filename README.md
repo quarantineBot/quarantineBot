@@ -9,18 +9,16 @@
 
 ### 🧠 About
 
-I build AI-first products end to end and consult on enterprise systems integration.
-Lately I'm deep in **agentic tooling**, **multi-tenant SaaS**, and **automated trading systems** —
-usually with a model in the loop and a bias toward shipping.
+I build AI-first products end to end and consult on enterprise systems integration (SAP Integration Suite / S/4HANA).
+Lately that means content-and-tools sites that earn their traffic, small daily-habit games, and automation that runs unattended, with a bias toward shipping.
 
 ### 🚀 What I'm building
 
-- **[Cross Court](https://cross-court.org)** 🆕 · _live_ — an everything-tennis hub: live ATP/WTA scores, rankings, players & tournaments proxied from **ESPN**, a player gear guide, news, and podcasts. `Next.js 15 (App Router) · Tailwind v4`.
-- **[iFlow Field Externalizer](https://github.com/quarantineBot/cpi-field-externalizer)** · _public_ — a Chrome (MV3) extension + zero-dependency engine that turns hardcoded values (URLs, hosts, credentials, ports) in **SAP Integration Suite** iFlows into externalized `{{parameters}}`. Tested and Chrome-Web-Store-ready.
-- **Agentic OS** — a personal operating layer for Claude Code: a library of custom skills, a navigable memory vault, self-improving weekly loops, and a live command-center dashboard — with usage tracking across **Claude / Gemini / OpenAI**.
-- **CaseAI** — AI-first, multi-tenant case-management SaaS for professional-services firms. `Next.js 16 · Prisma 7 · Vercel AI SDK` — client intake, document intelligence, RAG copilots, guardrails, billing, and a secure client portal.
-- **Algorithmic trading** — execution bots & strategies on Questrade and NinjaTrader (`Python`, `C#`), plus on-chain flash-loan arbitrage (`Solidity / Foundry`).
-- **Web & tools** — Astro/Next.js sites, a Stripe storefront, and a YAML → ATS-friendly résumé generator.
+- **[Cross Court](https://cross-court.org)** · _live_ — an everything-tennis hub: live ATP/WTA scores and rankings, player pages, gear guides, and a daily puzzle game, **Daily Rally**. `Next.js · Tailwind v4`
+- **[The Kitchen](https://the-kitchen-pb.com)** · _live_ — its pickleball sister site: 19+ research-backed guides, pro player profiles, and quiz-driven paddle, shoe and court finders. Built with structured data, consent-mode analytics and an SEO feedback loop on Search Console data. `Next.js 16 · React 19 · Tailwind v4`
+- **Halftime** · _in progress_ — a daily sports quiz with one go per day, streaks and a weekly table. `Cloudflare Workers · Supabase`
+- **[iFlow Field Externalizer](https://github.com/quarantineBot/cpi-field-externalizer)** · _open source_ — a Chrome MV3 extension plus a zero-dependency engine that turns hardcoded URLs, hosts and credentials in SAP CPI iFlows into `{{parameters}}`.
+- **Trading automation** — a Telegram-signal → OANDA gold bot with risk-based sizing, broker-side stops and layered safety interlocks, plus Questrade and NinjaTrader strategies. `Python · C#`, hosted on Railway.
 
 ### 🛠️ Tech
 
@@ -42,9 +40,9 @@ usually with a model in the loop and a bias toward shipping.
 
 ### ⚡ Currently
 
-- Building **[Cross Court](https://cross-court.org)** — a live-data tennis hub (`Next.js 15`, ESPN-powered scores & rankings).
-- Shipping **CaseAI** toward production; recently open-sourced **iFlow Field Externalizer** (SAP CPI).
-- Open to select **freelance / consulting** — AI product builds & systems integration.
+- Growing **The Kitchen** and **Cross Court** organically: content, internal linking and Core Web Vitals.
+- Building **Halftime** and tuning the Daily Rally game loop.
+- Open to select **freelance / consulting** work: AI product builds and SAP integration.
 
 ---
 
